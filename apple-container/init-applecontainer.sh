@@ -9,3 +9,7 @@ EOF
 container system stop || true
 container system start
 container builder delete 2>/dev/null || true   # recreate builder with new config
+
+# container compose
+#brew update
+#brew install container-compose
